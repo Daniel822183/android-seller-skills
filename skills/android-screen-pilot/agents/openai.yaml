@@ -1,0 +1,4 @@
+interface:
+  display_name: "安卓真机操作助手"
+  short_description: "在授权的 USB 安卓真机上按标签定位、核对页面和安全导航"
+  default_prompt: "使用 $android-screen-pilot 检查已授权安卓设备中的目标入口，先只读核对再按指定范围操作。"
